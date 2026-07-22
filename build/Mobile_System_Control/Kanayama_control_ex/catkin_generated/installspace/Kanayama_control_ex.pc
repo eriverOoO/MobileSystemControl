@@ -1,0 +1,8 @@
+prefix=/home/didgang1203/carla_ws/install
+
+Name: Kanayama_control_ex
+Description: Description of Kanayama_control_ex
+Version: 0.0.0
+Cflags: -I${prefix}/include
+Libs: -L${prefix}/lib 
+Requires: geometry_msgs roscpp rospy std_msgs visualization_msgs

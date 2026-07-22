@@ -1,0 +1,8 @@
+prefix=/home/didgang1203/carla_ws/devel
+
+Name: mobile_system_control
+Description: Description of mobile_system_control
+Version: 1.0.0
+Cflags: -I/home/didgang1203/carla_ws/src/Mobile_System_Control/carla_ros_bridge/mobile_system_control/include
+Libs: -L${prefix}/lib -lmobile_system_control
+Requires: carla_msgs roscpp std_msgs geometry_msgs nav_msgs

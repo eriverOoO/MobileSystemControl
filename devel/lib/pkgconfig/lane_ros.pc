@@ -1,0 +1,8 @@
+prefix=/home/didgang1203/carla_ws/devel
+
+Name: lane_ros
+Description: Description of lane_ros
+Version: 0.0.0
+Cflags: 
+Libs: -L${prefix}/lib 
+Requires: cv_bridge message_runtime rospy sensor_msgs std_msgs
